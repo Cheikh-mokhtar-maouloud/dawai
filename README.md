@@ -18,6 +18,43 @@
 
 ---
 
+## لقطات الشاشة
+
+> كل البيانات الظاهرة في اللقطات تجريبية (من `db/seed.sql`).
+
+### تطبيق المريض (mobile)
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/mobile-login.png" width="230" alt="تسجيل الدخول"><br><sub>الدخول برقم الهاتف</sub></td>
+    <td align="center"><img src="docs/screenshots/mobile-home.png" width="230" alt="البحث عن دواء"><br><sub>البحث عن دواء أو تصوير الوصفة</sub></td>
+    <td align="center"><img src="docs/screenshots/mobile-request.png" width="230" alt="ردود الصيدليات"><br><sub>ردود الصيدليات لحظياً مع السعر والمسافة</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/mobile-order.png" width="230" alt="الحجز ورمز التسليم"><br><sub>الحجز ورمز التسليم</sub></td>
+    <td align="center"><img src="docs/screenshots/mobile-pharmacies.png" width="230" alt="الصيدليات المناوبة"><br><sub>الصيدليات المناوِبة والمفتوحة</sub></td>
+    <td align="center"><img src="docs/screenshots/mobile-doctors.png" width="230" alt="دليل الأطباء"><br><sub>دليل الأطباء</sub></td>
+  </tr>
+</table>
+
+### لوحة الصيدليات والإدارة (dashboard)
+
+**طلبات المرضى القريبين** — يرد الصيدلي: متوفر / جزئياً / غير متوفر + السعر
+![طلبات المرضى](docs/screenshots/dashboard-requests.png)
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/dashboard-orders.png" alt="الحجوزات"><br><sub>الحجوزات وحالاتها</sub></td>
+    <td align="center"><img src="docs/screenshots/dashboard-shifts.png" alt="المناوبة"><br><sub>جدول المناوبة</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/dashboard-admin.png" alt="لوحة الإدارة"><br><sub>لوحة الإدارة: توثيق الصيدليات والإحصائيات</sub></td>
+    <td align="center"><img src="docs/screenshots/dashboard-login.png" alt="دخول الصيدلي"><br><sub>دخول الصيدلي</sub></td>
+  </tr>
+</table>
+
+---
+
 ## التشغيل محلياً
 
 ### المتطلبات
